@@ -1,0 +1,1 @@
+$each($all("form input, form textarea"),e=>$e(e,"focus",function(){e.parentNode.querySelector("label").classList.add("active")})),$each($all("form input, form textarea"),e=>$e(e,"blur",function(){e.value.length==0&&e.parentNode.querySelector("label").classList.remove("active")}))
